@@ -1,6 +1,6 @@
 # Hi, I'm Çağatay 👋
 
-**Software Engineer** focused on **Backend Microservices (C# / Java)**, **Applied Computer Vision (Python / PyTorch / OpenCV / ONNX)**, and **Cross-Platform Mobile Engineering (Flutter / C++20)**.
+**Software Engineer** focused on **Java & Python** — building **Backend Microservices (Java / C#)**, **Applied Computer Vision (Python / PyTorch / OpenCV / ONNX)**, and **Cross-Platform Mobile Apps (Flutter / C++20)**.
 
 > **[English](#featured-projects)** | **[Türkçe](#türkçe)**
 
@@ -18,7 +18,7 @@
 
 ## Tech Stack
 
-- **Backend & Microservices:** `C# (.NET)` · `Java` · `FastAPI` · `REST APIs` · `MongoDB` · `PostgreSQL` · `Docker`
+- **Backend & Microservices:** `Java` · `C# (.NET)` · `FastAPI` · `REST APIs` · `MongoDB` · `PostgreSQL` · `Docker`
 - **Computer Vision & ML:** `Python` · `PyTorch` · `OpenCV` · `timm` · `ONNX Runtime` · `InsightFace` · `2D-FFT / Template Matching`
 - **Mobile & Native:** `Flutter (Dart)` · `C++20` · `CMake` · `Dart FFI`
 - **Web & Tooling:** `TypeScript` · `Git` · `CI/CD`
@@ -29,7 +29,7 @@
 
 ## Türkçe
 
-**Yazılım Mühendisi** — ağırlıklı olarak **C# / Java mikroservis mimarileri**, **Uygulamalı Bilgisayarlı Görü (Python / PyTorch / OpenCV / ONNX)** ve **çok platformlu mobil geliştirme (Flutter / C++20)** alanlarında projeler geliştiriyorum.
+**Yazılım Mühendisi** — ağırlıklı olarak **Java ve Python** odağında **mikroservis mimarileri (Java / C#)**, **Uygulamalı Bilgisayarlı Görü (Python / PyTorch / OpenCV / ONNX)** ve **çok platformlu mobil geliştirme (Flutter / C++20)** alanlarında projeler geliştiriyorum.
 
 ### Öne Çıkan Projeler
 - **[puzlens-cv-benchmark](https://github.com/cagatayau/puzlens-cv-benchmark):** 500–3.000 parçalık fiziksel yapbozlar için parlama füzyonu, 3 kademeli GPU 2D-FFT ZNCC piramidi, çoklu masa/tepsi segmentasyonu ve FP16 ONNX doğrulama laboratuvarı.
