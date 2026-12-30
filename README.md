@@ -2,6 +2,8 @@
 
 **Software Engineer** focused on **Java & Python** — building **Backend Microservices (Java / C#)**, **Applied Computer Vision (Python / PyTorch / OpenCV / ONNX)**, and **Cross-Platform Mobile Apps (Flutter / C++20)**.
 
+[![Email](https://img.shields.io/badge/Email-cagatayy.altin%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:cagatayy.altin@gmail.com)
+
 > **[English](#featured-projects)** | **[Türkçe](#türkçe)**
 
 ---
@@ -35,3 +37,6 @@
 - **[puzlens-cv-benchmark](https://github.com/cagatayau/puzlens-cv-benchmark):** 500–3.000 parçalık fiziksel yapbozlar için parlama füzyonu, 3 kademeli GPU 2D-FFT ZNCC piramidi, çoklu masa/tepsi segmentasyonu ve FP16 ONNX doğrulama laboratuvarı.
 - **[Deepfakeproje](https://github.com/cagatayau/Deepfakeproje):** `EfficientNet-B4` ve `InsightFace` tabanlı çoklu yüz kimlik takipli video deepfake tespit eğitim hattı ve Streamlit web arayüzü.
 - **PuzLens *(Kapalı Kaynak Ürün)*:** Cihaz içi C++20 + ONNX motoru ve Flutter arayüzüyle geliştirilen hibrit yapboz asistanı.
+
+### İletişim
+- **E-posta:** [cagatayy.altin@gmail.com](mailto:cagatayy.altin@gmail.com)
