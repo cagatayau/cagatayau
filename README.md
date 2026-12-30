@@ -1,0 +1,37 @@
+# Hi, I'm Çağatay 👋
+
+**Software Engineer** focused on **Backend Microservices (C# / Java)**, **Applied Computer Vision (Python / PyTorch / OpenCV / ONNX)**, and **Cross-Platform Mobile Engineering (Flutter / C++20)**.
+
+> **[English](#featured-projects)** | **[Türkçe](#türkçe)**
+
+---
+
+## Featured Projects
+
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **[puzlens-cv-benchmark](https://github.com/cagatayau/puzlens-cv-benchmark)** | `Python` `PyTorch` `OpenCV` `ONNX` | Computer vision benchmark suite for 500–3,000 piece jigsaw puzzle localization: micro-burst glare fusion, 3-level GPU 2D-FFT ZNCC pyramid (**22× speedup**, **0.0% High-Conf FP**), multi-piece tray segmentation & reverse search, and FP16 ONNX parity verification. |
+| **[Deepfakeproje](https://github.com/cagatayau/Deepfakeproje)** | `Python` `PyTorch` `timm` `InsightFace` `Streamlit` | Video deepfake detection training pipeline and interactive web platform using `EfficientNet-B4` (3-phase progressive unfreezing on DFDC) with multi-face identity tracking and optional MongoDB logging. |
+| **PuzLens *(Private Product)*** | `Flutter` `Dart FFI` `C++20` `FastAPI` `ONNX` | Hybrid on-device + serverless GPU mobile companion app built on top of the PuzLens computer vision core. |
+
+---
+
+## Tech Stack
+
+- **Backend & Microservices:** `C# (.NET)` · `Java` · `FastAPI` · `REST APIs` · `MongoDB` · `PostgreSQL` · `Docker`
+- **Computer Vision & ML:** `Python` · `PyTorch` · `OpenCV` · `timm` · `ONNX Runtime` · `InsightFace` · `2D-FFT / Template Matching`
+- **Mobile & Native:** `Flutter (Dart)` · `C++20` · `CMake` · `Dart FFI`
+- **Web & Tooling:** `TypeScript` · `Git` · `CI/CD`
+
+---
+
+<a id="türkçe"></a>
+
+## Türkçe
+
+**Yazılım Mühendisi** — ağırlıklı olarak **C# / Java mikroservis mimarileri**, **Uygulamalı Bilgisayarlı Görü (Python / PyTorch / OpenCV / ONNX)** ve **çok platformlu mobil geliştirme (Flutter / C++20)** alanlarında projeler geliştiriyorum.
+
+### Öne Çıkan Projeler
+- **[puzlens-cv-benchmark](https://github.com/cagatayau/puzlens-cv-benchmark):** 500–3.000 parçalık fiziksel yapbozlar için parlama füzyonu, 3 kademeli GPU 2D-FFT ZNCC piramidi, çoklu masa/tepsi segmentasyonu ve FP16 ONNX doğrulama laboratuvarı.
+- **[Deepfakeproje](https://github.com/cagatayau/Deepfakeproje):** `EfficientNet-B4` ve `InsightFace` tabanlı çoklu yüz kimlik takipli video deepfake tespit eğitim hattı ve Streamlit web arayüzü.
+- **PuzLens *(Kapalı Kaynak Ürün)*:** Cihaz içi C++20 + ONNX motoru ve Flutter arayüzüyle geliştirilen hibrit yapboz asistanı.
