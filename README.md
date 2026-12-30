@@ -2,6 +2,7 @@
 
 **Software Engineer** focused on **Java & Python** — building **Backend Microservices (Java / C#)**, **Applied Computer Vision (Python / PyTorch / OpenCV / ONNX)**, and **Cross-Platform Mobile Apps (Flutter / C++20)**.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%C3%87a%C4%9Fatay%20Alt%C4%B1n-0A66C2?style=flat)](https://www.linkedin.com/in/%C3%A7a%C4%9Fatay-alt%C4%B1n-682222257/)
 [![Email](https://img.shields.io/badge/Email-cagatayy.altin%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:cagatayy.altin@gmail.com)
 
 > **[English](#featured-projects)** | **[Türkçe](#türkçe)**
@@ -39,4 +40,5 @@
 - **PuzLens *(Kapalı Kaynak Ürün)*:** Cihaz içi C++20 + ONNX motoru ve Flutter arayüzüyle geliştirilen hibrit yapboz asistanı.
 
 ### İletişim
+- **LinkedIn:** [linkedin.com/in/çağatay-altın-682222257](https://www.linkedin.com/in/%C3%A7a%C4%9Fatay-alt%C4%B1n-682222257/)
 - **E-posta:** [cagatayy.altin@gmail.com](mailto:cagatayy.altin@gmail.com)
